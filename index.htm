@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To-do-lista</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app" aria-label="To-do-lista">
+    <header>
+      <h1>To-do-lista</h1>
+      <p>Lägg till en händelse och ta bort den när du är klar. (Sparas inte mellan omstarter.)</p>
+    </header>
+
+    <section class="controls" aria-label="Kontroller">
+      <input id="todoInput" type="text" placeholder="Skriv en händelse..." autocomplete="off" />
+      <button id="addBtn" type="button">Lägg till</button>
+    </section>
+
+    <div class="meta">
+      <span id="countText">0 händelser</span>
+      <button id="clearBtn" class="clear" type="button">Rensa allt</button>
+    </div>
+
+    <section aria-label="Lista">
+      <ul id="todoList"></ul>
+      <div id="emptyState" class="empty">Inga händelser ännu. Lägg till en ovan 👆</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
